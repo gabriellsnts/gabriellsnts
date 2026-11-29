@@ -1,8 +1,7 @@
 # Gabriel Santos
 
-**Graduando em Sistemas de Informação pelo Instituto Federal de Sergipe (IFS), com foco em desenvolvimento backend utilizando Java, Spring Boot e PostgreSQL.**
-
-**Venho consolidando minha base técnica por meio de projetos práticos e acadêmicos, construindo APIs REST com arquitetura em camadas, modelagem relacional e versionamento estruturado com Git e GitHub.**
+**Graduando em Sistemas de Informação pelo Instituto Federal de Sergipe (IFS), com foco em desenvolvimento backend com Java, Spring Boot e PostgreSQL.
+Desenvolvo projetos práticos e acadêmicos focados na construção de APIs REST com arquitetura em camadas, modelagem de bancos de dados relacionais e controle de versão com Git e GitHub.**
 ## 🌐 Onde me encontrar
 
 <p align="left">
