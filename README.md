@@ -39,9 +39,11 @@
 ## 📊 GitHub Stats
 
 <p align="left">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gabriellsnts&show_icons=true&theme=tokyonight&count_private=true&exclude_repo=spam-project" />
+  <img width="400" height="170"
+    src="https://github-readme-stats.vercel.app/api?username=gabriellsnts&show_icons=true&theme=tokyonight&count_private=true&exclude_repo=spam-project&card_width=400" />
 
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellsnts&layout=compact&theme=tokyonight&exclude_repo=spam-project" />
+  <img width="400" height="170"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellsnts&layout=compact&theme=tokyonight&exclude_repo=spam-project&card_width=400" />
 </p>
 ---
 
