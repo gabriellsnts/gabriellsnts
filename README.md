@@ -1,16 +1,53 @@
-## Hi there 👋
+# Gabriel Santos
 
-<!--
-**gabriellsnts/gabriellsnts** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Graduando em Sistemas de Informação pelo Instituto Federal de Sergipe (IFS), com foco em desenvolvimento backend utilizando Java, Spring Boot e PostgreSQL.**
 
-Here are some ideas to get you started:
+**Venho consolidando minha base técnica por meio de projetos práticos e acadêmicos, construindo APIs REST com arquitetura em camadas, modelagem relacional e versionamento estruturado com Git e GitHub.**
+## 🌐 Onde me encontrar
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="left">
+  <a href="https://github.com/gabriellsnts">
+    <img src="https://img.shields.io/badge/GitHub-gabriellsnts-181717?style=for-the-badge&logo=github" />
+  </a>
+
+  <a href="https://instagram.com/gabriell_sntss_">
+    <img src="https://img.shields.io/badge/Instagram-@gabriell_sntss_-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+
+  <a href="https://mail.google.com/mail/?view=cm&to=gsantoss035@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contato-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
+
+---
+## 🛠️ Tech Stack
+
+
+
+### Backend
+
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=java)
+![Spring](https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql)
+
+### DevOps & Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+---
+
+## 📊 GitHub Stats
+
+<p align="left">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=gabriellsnts&show_icons=true&theme=tokyonight&count_private=true&exclude_repo=spam-project" />
+
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriellsnts&layout=compact&theme=tokyonight&exclude_repo=spam-project" />
+</p>
+---
+
+## 🚀 Filosofia
+
+> _"Escrever código não é apenas fazer funcionar.  
+> É entender os fundamentos para construir soluções claras, bem estruturadas e feitas para evoluir."_
+
+---
